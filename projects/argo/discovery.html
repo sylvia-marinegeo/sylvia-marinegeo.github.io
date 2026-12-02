@@ -14,14 +14,18 @@
 
 <body class="argo-page">
 
-  <header>
-    <nav>
-      <a class="logo" href="/">MARINE GEOSCIENCE</a>
-      <div>
-        <a href="/">Home</a>
-        <a href="#overview">Overview</a>
-        <a href="#discovery">Discovery</a>
-        <a href="#results">Results</a>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a class="site-brand" href="../../index.html">
+        MARINE GEOSCIENCE
+      </a>
+
+      <div class="nav-links">
+        <a href="../../index.html">Home</a>
+        <a href="../../index.html#projects">Projects</a>
+        <a href="https://github.com/sylvia-marinegeo"
+          target="_blank"
+          rel="noopener noreferrer">GitHub</a>
       </div>
     </nav>
   </header>
@@ -51,6 +55,8 @@
 
     </div>
   </div>
+
+  <div id="project-nav-container"></div>
 
   <main>
 
@@ -432,19 +438,11 @@
         </a>
       </p>
 
-      <h3>Reference</h3>
-
-      <p>
-        Casanova-Masjoan, M., et al. (2017).
-        <em>Characteristics and evolution of an Agulhas ring</em>.
-        Journal of Geophysical Research: Oceans.
-        <a
-          href="https://doi.org/10.1002/2017JC012969"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          https://doi.org/10.1002/2017JC012969
-        </a>
+      <p class="citation">
+        Scientific context: Casanova-Masjoan et al. (2017).
+        See <a href="references.html#literature">
+          References &amp; Data Sources
+        </a> for the full citation.
       </p>
 
     </section>
@@ -1305,6 +1303,8 @@
       </a>
     </p>
   </footer>
+
+  <script src="script.js"></script>
   
 </body>
 </html>
