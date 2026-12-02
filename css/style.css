@@ -912,8 +912,11 @@ select{padding:10px 15px;
 
 @media (max-width: 600px) {
   .project-nav {
-    justify-content: flex-start;
-    gap: 1.5rem;
+    justify-content: center;
+    justify-content: safe center;
+    flex-wrap: nowrap;
+    gap: 1.25rem;
+    padding: 0 1rem;
     overflow-x: auto;
     white-space: nowrap;
   }
