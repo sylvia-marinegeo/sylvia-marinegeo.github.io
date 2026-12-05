@@ -141,14 +141,19 @@
 
       <p>
         <strong>Application — Part II:</strong>
-        Provides a framework for combining Argo
-        hydrographic observations with satellite
-        altimetry to investigate the internal structure
-        and temporal evolution of an Agulhas ring.
-        Particularly relevant to mode-water identification,
-        seasonal restratification, subduction, and the
-        persistence of subsurface eddy structure despite
-        weakening surface signatures.
+        Provides context for the internal thermohaline
+        structure of Agulhas rings, mode-water cores,
+        seasonal transformation, and subsurface
+        hydrographic persistence.
+      </p>
+
+      <p>
+        Appendix F (Table F1) provides a compilation
+        of published mode-water classifications used
+        in the comparison with the observed candidate
+        mode-water layer, including classifications
+        originally described by McCartney (1977, 1982),
+        Sato and Polito (2014), and de Souza et al. (2018).
       </p>
 
       <h3>Provost et al. (1999)</h3>
@@ -173,6 +178,31 @@
         and potential vorticity. Provides a reference
         for evaluating possible STMW3 characteristics
         in the observed profiles.
+      </p>
+
+      <h3>Sato &amp; Polito (2014)</h3>
+
+      <p>
+        Sato, O. T., &amp; Polito, P. S. (2014).
+        Observation of South Atlantic subtropical
+        mode waters with Argo profiling float data.
+        <em>Journal of Geophysical Research: Oceans, 119</em>(5),
+        2860–2881.
+        <a href="https://doi.org/10.1002/2013JC009438"
+           target="_blank" rel="noopener noreferrer">
+          https://doi.org/10.1002/2013JC009438
+        </a>
+      </p>
+
+      <p>
+        <strong>Application — Part II:</strong>
+        Provides additional context for South Atlantic
+        Subtropical Mode Water classification and
+        hydrographic variability. Particularly relevant
+        to the comparison of the observed candidate
+        mode-water layer with published classifications
+        and the relationship between mode-water formation
+        and mesoscale circulation.
       </p>
 
       <h3>Zhang et al. (2021)</h3>
@@ -201,6 +231,7 @@
 
     </section>
 
+    
     <section id="data-sources">
 
       <div class="section-label">Observational Resources</div>
@@ -209,8 +240,9 @@
 
       <p>
         The investigation combines in situ hydrographic
-        measurements with satellite-derived observations
-        and mesoscale eddy tracking records.
+        measurements with satellite-derived observations,
+        mesoscale eddy tracking records, and atmospheric
+        reanalysis.
       </p>
 
       <h3>International Argo Program</h3>
@@ -227,6 +259,14 @@
         its observational record to examine hydrographic
         variability and identify unusual water-column
         structures.
+      </p>
+
+      <p>
+        Part II additionally uses independent regional
+        Argo profiles collected between June and August
+        2009 to compare water-mass properties and identify
+        potential precursor waters for the observed
+        candidate mode-water layer.
       </p>
 
       <p>
@@ -252,7 +292,7 @@
         </a>
       </p>
 
-      <h3>Satellite Altimetry</h3>
+      <h3>Copernicus Marine — Satellite Altimetry (DUACS)</h3>
 
       <p>
         Satellite-derived sea-level anomaly (SLA)
@@ -266,6 +306,56 @@
         circulation, identify positive sea-level
         anomalies, and investigate their spatial
         and temporal relationship with the float.
+      </p>
+
+      <p>
+        Part II additionally uses eastward and northward
+        absolute surface geostrophic velocity components
+        to investigate potential transport pathways
+        through forward and backward numerical
+        particle tracking experiments.
+      </p>
+
+      <p>
+        These velocity fields represent surface
+        geostrophic circulation rather than the
+        three-dimensional movement of subsurface
+        water masses.
+      </p>
+
+      <p>
+        Copernicus Marine Service.
+        <em>
+          Global Ocean Gridded L4 Sea Surface Heights
+          and Derived Variables Reprocessed 1993 Ongoing.
+        </em>
+        Product SEALEVEL_GLO_PHY_L4_MY_008_047.
+        <a href="https://doi.org/10.48670/moi-00148"
+           target="_blank" rel="noopener noreferrer">
+          https://doi.org/10.48670/moi-00148
+        </a>
+      </p>
+
+      <p>
+        <strong>Dataset identifier:</strong>
+        <code>cmems_obs-sl_glo_phy-ssh_my_allsat-l4-duacs-0.125deg_P1D</code>
+      </p>
+
+      <p>
+        <strong>Spatial resolution:</strong>
+        0.125° geographical grid spacing.
+      </p>
+
+      <p>
+        <strong>Temporal resolution:</strong>
+        Daily fields.
+      </p>
+
+      <p>
+        <a href="https://marine.copernicus.eu/"
+           target="_blank" rel="noopener noreferrer">
+          Copernicus Marine Service
+        </a>
       </p>
 
       <h3>Mesoscale Eddy Trajectory Atlas (META4.0)</h3>
@@ -287,9 +377,105 @@
       </p>
 
       <p>
+        In Part II, the first catalogued observation
+        of the anticyclone provides a geographical
+        and temporal reference for the numerical
+        particle tracking experiments.
+      </p>
+
+      <p>
+        CLS &amp; CNES (2026).
+        <em>
+          Mesoscale Eddy Trajectory Atlas,
+          META4.0 delayed-time, all-satellite version.
+        </em>
+        AVISO+.
+        <a href="https://doi.org/10.24400/527896/a01-2026.001"
+           target="_blank" rel="noopener noreferrer">
+          https://doi.org/10.24400/527896/a01-2026.001
+        </a>
+      </p>
+
+      <p>
+        <strong>File used:</strong>
+        <code>META4_DT_allsat_anticyclonic_19930101_20230908.nc</code>
+      </p>
+
+      <p>
         <a href="https://www.aviso.altimetry.fr/"
            target="_blank" rel="noopener noreferrer">
           AVISO Satellite Altimetry
+        </a>
+      </p>
+
+      <h3>ERA5 Atmospheric Reanalysis</h3>
+
+      <p>
+        ERA5 atmospheric reanalysis, produced by the
+        European Centre for Medium-Range Weather
+        Forecasts (ECMWF), provides estimates of
+        atmospheric conditions and surface energy
+        exchange.
+      </p>
+
+      <p>
+        Hourly single-level data from June through
+        November 2009 are used to investigate
+        atmospheric cooling and its potential role
+        in the seasonal transformation of regional
+        precursor waters.
+      </p>
+
+      <p>
+        Four components of surface energy exchange
+        are incorporated into the simplified
+        heat-budget experiments:
+      </p>
+
+      <ul>
+        <li>Surface net solar radiation.</li>
+        <li>Surface net thermal radiation.</li>
+        <li>Surface sensible heat flux.</li>
+        <li>Surface latent heat flux.</li>
+      </ul>
+
+      <p>
+        These variables are combined to estimate
+        cumulative net surface energy exchange
+        and evaluate the thermodynamic feasibility
+        of the proposed water-mass transformation
+        mechanism.
+      </p>
+
+      <p>
+        Hersbach, H., Bell, B., Berrisford, P.,
+        Biavati, G., Horányi, A., Muñoz Sabater, J.,
+        Nicolas, J., Peubey, C., Radu, R., Rozum, I.,
+        Schepers, D., Simmons, A., Soci, C.,
+        Dee, D., &amp; Thépaut, J.-N. (2023).
+        <em>
+          ERA5 hourly data on single levels
+          from 1940 to present.
+        </em>
+        Copernicus Climate Change Service (C3S),
+        Climate Data Store.
+        <a href="https://doi.org/10.24381/cds.adbb2d47"
+           target="_blank" rel="noopener noreferrer">
+          https://doi.org/10.24381/cds.adbb2d47
+        </a>
+      </p>
+
+      <p>
+        Contains modified Copernicus Climate Change
+        Service information. The original hourly
+        energy fields were processed into cumulative
+        heat-budget estimates for this investigation.
+      </p>
+
+      <p>
+        <a href="https://cds.climate.copernicus.eu/"
+           target="_blank" rel="noopener noreferrer">
+          Copernicus Climate Data Store
         </a>
       </p>
 
@@ -358,7 +544,7 @@
           GSW-Python documentation
         </a>
       </p>
-
+      
       <h3>Scientific Python</h3>
 
       <p>
@@ -368,6 +554,189 @@
         scientific visualization throughout the
         investigation.
       </p>
+
+      <p>
+        These libraries provide the computational
+        foundation for hydrographic profile analysis,
+        density-coordinate transformations, regional
+        water-mass comparisons, atmospheric heat-budget
+        calculations, and numerical transport experiments.
+      </p>
+
+      <h3>Spatial and Temporal Interpolation</h3>
+
+      <p>
+        SciPy's RegularGridInterpolator is used to
+        estimate surface geostrophic velocities
+        at geographical positions and times between
+        the original satellite-derived grid points.
+      </p>
+
+      <p>
+        This interpolation enables the numerical
+        integration of particle trajectories using
+        time steps shorter than the daily temporal
+        resolution of the original velocity fields.
+      </p>
+
+      <p>
+        <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.RegularGridInterpolator.html"
+           target="_blank" rel="noopener noreferrer">
+          SciPy RegularGridInterpolator documentation
+        </a>
+      </p>
+
+      <h3>Geospatial Visualization</h3>
+
+      <p>
+        Cartopy supports geographical visualization
+        of Argo float trajectories, satellite-derived
+        ocean circulation, mesoscale eddy contours,
+        regional atmospheric forcing, and simulated
+        particle transport pathways.
+      </p>
+
+      <p>
+        <a href="https://scitools.org.uk/cartopy/docs/latest/"
+           target="_blank" rel="noopener noreferrer">
+          Cartopy documentation
+        </a>
+      </p>
+
+      <h3>Scientific Data Access</h3>
+
+      <p>
+        The Copernicus Marine Toolbox and Climate
+        Data Store API provide programmatic access
+        to satellite altimetry and atmospheric
+        reanalysis datasets used in the investigation.
+      </p>
+
+      <p>
+        <a href="https://toolbox-docs.marine.copernicus.eu/"
+           target="_blank" rel="noopener noreferrer">
+          Copernicus Marine Toolbox documentation
+        </a>
+      </p>
+
+      <p>
+        <a href="https://cds.climate.copernicus.eu/how-to-api"
+           target="_blank" rel="noopener noreferrer">
+          Climate Data Store API documentation
+        </a>
+      </p>
+
+      <h3>Exploratory Numerical Methods</h3>
+
+      <p>
+        Part II introduces several simplified
+        analytical and numerical experiments
+        to investigate potential water-mass
+        transformation and transport processes.
+      </p>
+
+      <ul>
+        <li>
+          Idealized vertical homogenization of
+          regional hydrographic profiles.
+        </li>
+
+        <li>
+          Fixed-depth mixed-layer heat-budget
+          calculations.
+        </li>
+
+        <li>
+          Forward and backward Lagrangian particle
+          tracking using satellite-derived surface
+          geostrophic velocities.
+        </li>
+
+        <li>
+          Euler and fourth-order Runge–Kutta
+          numerical integration.
+        </li>
+
+        <li>
+          Numerical time-step sensitivity and
+          particle release-position experiments.
+        </li>
+      </ul>
+
+      <p>
+        These experiments are simplified exploratory
+        implementations developed for this investigation.
+        They do not reproduce a single published
+        oceanographic model or constitute a complete
+        simulation of water-mass formation and transport.
+      </p>
+
+      <h3>Generative AI and Methodological Validation</h3>
+
+      <p>
+        Generative AI was used throughout the
+        investigation for code development,
+        conceptual explanations, literature
+        exploration, methodological suggestions,
+        experimental design, interpretation, and
+        preparation of the research narrative.
+      </p>
+
+      <p>
+        Its role evolved from computational
+        assistance to substantial methodological
+        guidance as the investigation progressed
+        beyond the scope of my current academic
+        training.
+      </p>
+
+      <p>
+        The later numerical experiments have not
+        been independently reviewed by a specialist
+        in physical oceanography. Their results
+        should therefore be interpreted as
+        exploratory findings rather than validated
+        reconstructions of water-mass formation
+        or transport.
+      </p>
+
+      <p>
+        A more detailed discussion of the role
+        of generative AI, methodological limitations,
+        and scientific uncertainty is provided in
+        the concluding section of Part II.
+      </p>
+
+      <a class="project-link" href="hydrography.html#stage-08">
+        Scientific Conclusions and Personal Reflections &rarr;
+      </a>
+
+      <h3>Research Repository</h3>
+
+      <p>
+        The associated GitHub repository documents
+        the computational investigation and provides
+        access to the project code, analytical
+        workflows, numerical experiments, and
+        intermediate results.
+      </p>
+
+      <p>
+        The notebooks provide additional details
+        about data processing, methodological
+        assumptions, and the limitations of
+        the individual experiments.
+      </p>
+
+      <p>
+        <a href="https://github.com/sylvia-marinegeo/argoFloat"
+           target="_blank" rel="noopener noreferrer">
+          View the Argo investigation on GitHub
+        </a>
+      </p>
+
+    </section>
+
 
       <h3>Research Repository</h3>
 
@@ -386,39 +755,57 @@
 
     </section>
 
+    
     <section id="further-reading">
 
       <div class="section-label">Continuing Research</div>
 
-      <h2>Further Reading</h2>
+      <h2>Directions for Further Research</h2>
 
       <p>
-        The following publications have been identified
-        as relevant to the ongoing investigation but
-        have not yet been incorporated into the
-        analytical framework.
-      </p>
-
-      <h3>Sato &amp; Polito (2014)</h3>
-
-      <p>
-        Sato, O. T., &amp; Polito, P. S. (2014).
-        Observation of South Atlantic subtropical
-        mode waters with Argo profiling float data.
-        <em>Journal of Geophysical Research: Oceans, 119</em>(5),
-        2860–2881.
-        <a href="https://doi.org/10.1002/2013JC009438"
-           target="_blank" rel="noopener noreferrer">
-          https://doi.org/10.1002/2013JC009438
-        </a>
+        Although the exploratory investigation is
+        complete, several questions concerning the
+        formation, transformation, and transport
+        history of the observed water remain unresolved.
       </p>
 
       <p>
-        <strong>Potential application — Part II:</strong>
-        The relationship between mode-water layer
-        thickness and anticyclonic eddies, using
-        Argo hydrographic observations in the
-        South Atlantic.
+        Potential directions for further research include:
+      </p>
+
+      <ul>
+        <li>
+          Three-dimensional circulation and subsurface
+          water-mass transport within mesoscale eddies.
+        </li>
+
+        <li>
+          Seasonal mixed-layer evolution and
+          mode-water formation.
+        </li>
+
+        <li>
+          Interactions between atmospheric forcing,
+          ocean circulation, and vertical mixing.
+        </li>
+
+        <li>
+          Lagrangian transport modeling using
+          depth-dependent velocity fields.
+        </li>
+
+        <li>
+          Numerical uncertainty and sensitivity
+          in reconstructed ocean transport pathways.
+        </li>
+      </ul>
+
+      <p>
+        These topics extend beyond the scope of
+        the present investigation and represent
+        areas of physical oceanography that I
+        would like to explore further as I
+        continue my studies.
       </p>
 
     </section>

@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="An oceanographic investigation of hydrographic variability, mesoscale eddies, and water-mass structure using Argo float observations and satellite altimetry.">
+  <meta name="description" content="An exploratory oceanographic investigation of hydrographic variability, mesoscale eddies, water-mass transformation, and potential transport pathways using Argo observations, satellite altimetry, atmospheric reanalysis, and scientific computing.">
 
   <title>Argo Float Investigation | Marine Geoscience</title>
 
@@ -39,10 +39,10 @@
       <h1>Hydrographic Variability and Mesoscale Eddy Interactions</h1>
 
       <p>
-        An investigation combining Argo hydrographic observations,
-        satellite altimetry, and scientific computing to examine
-        mesoscale eddy interactions and water-mass structure
-        in the Agulhas region.
+        An exploratory investigation combining Argo hydrographic observations,
+        satellite altimetry, atmospheric reanalysis, and scientific computing
+        to examine mesoscale circulation, water-mass structure, and potential
+        transformation and transport processes in the Agulhas region.
       </p>
 
       <p class="project-author">
@@ -74,6 +74,14 @@
         altimetry and mesoscale eddy tracking, the investigation
         explores the relationship between subsurface ocean structure
         and dynamic circulation features.
+      </p>
+
+      <p>
+        The investigation subsequently examines the internal structure
+        of an anticyclone encountered by the float in late 2009,
+        exploring the physical processes that may have contributed
+        to its hydrographic properties and the challenges associated
+        with reconstructing the geographical origin of its waters.
       </p>
 
       <div class="metadata">
@@ -146,10 +154,27 @@
       </p>
 
       <p>
+        After establishing an extended association between the
+        float and a satellite-tracked anticyclone, I became
+        interested in understanding the water inside it.
+        Initially, I hoped that its hydrographic properties
+        would provide further evidence of an Agulhas origin.
+      </p>
+
+      <p>
+        However, examining those properties introduced increasingly
+        complex questions about water-mass formation, seasonal
+        transformation, atmospheric forcing, and ocean circulation.
+        The investigation gradually shifted from searching for
+        a geographical origin to exploring the physical processes
+        that shape the properties of ocean water.
+      </p>
+
+      <p>
         What began as an attempt to explain a single unusual
-        profile gradually developed into a broader investigation
-        of mesoscale circulation and the hydrographic structure
-        of an anticyclonic eddy.
+        profile ultimately became an exploration of physical
+        oceanography, computational research, and the limitations
+        of scientific inference.
       </p>
 
     </section>
@@ -178,21 +203,53 @@
           between the float and identified anticyclones.
         </p>
 
+        <h3>Internal Hydrographic Structure</h3>
+
+        <p>
+          Examine the displacement of density surfaces and
+          distinguish changes in vertical structure from
+          differences in water-mass properties using
+          density-coordinate analysis and heave–spice
+          decomposition.
+        </p>
+
         <h3>Water-Mass Characterization</h3>
 
         <p>
-          Examine the hydrographic properties, vertical structure,
-          and potential origins of water masses observed during
-          the anticyclone encounter.
+          Investigate the properties, vertical extent, and
+          stratification of a candidate mode-water layer,
+          comparing its characteristics with published
+          mode-water classifications and regional
+          hydrographic observations.
         </p>
 
-        <h3>Subsurface Eddy Evolution</h3>
+        <h3>Water-Mass Transformation</h3>
 
         <p>
-          Investigate how the internal hydrographic structure
-          evolves through time and whether subsurface signatures
-          persist as the satellite-derived surface expression
-          of the eddy changes.
+          Explore whether seasonal atmospheric cooling and
+          vertical mixing could potentially transform regional
+          precursor waters into water with hydrographic
+          properties similar to those observed within
+          the anticyclone.
+        </p>
+
+        <h3>Potential Transport Pathways</h3>
+
+        <p>
+          Investigate geographical connectivity using forward
+          and backward particle tracking experiments based
+          on satellite-derived surface geostrophic velocities.
+        </p>
+
+        <h3>Numerical Reliability and Scientific Uncertainty</h3>
+
+        <p>
+          Examine the sensitivity of simulated transport
+          pathways to numerical integration methods,
+          integration time steps, and particle release
+          positions, while assessing the limitations of
+          inferring subsurface water-mass histories from
+          surface circulation.
         </p>
 
       </div>
@@ -228,6 +285,12 @@
           satellite-derived effective contour.
         </p>
 
+        <p>
+          This first investigation establishes the observational
+          context for examining the internal hydrographic
+          structure of the anticyclone.
+        </p>
+
         <div class="tags">
           <span class="tag">Argo</span>
           <span class="tag">Satellite Altimetry</span>
@@ -244,29 +307,50 @@
       <div class="project-card">
 
         <div class="project-label">
-          Part II · Research in Progress
+          Part II · Completed Investigation
         </div>
 
-        <h3>Beyond the Surface</h3>
+        <h3>Inside the Anticyclone: Beyond the Search for an Origin</h3>
 
         <p>
           Building on the findings of Part I, the second
           investigation shifts from identifying the anticyclone
-          to understanding its internal hydrographic structure.
+          to understanding its internal hydrographic structure
+          and the physical processes that may have shaped it.
         </p>
 
         <p>
-          The analysis examines water-mass characteristics,
-          mode-water signatures, vertical stratification,
-          and the evolution of subsurface hydrographic
-          properties during the encounter.
+          Density-coordinate analysis, heave–spice decomposition,
+          and stratification analysis reveal a distinctive
+          mode-water-like layer. Comparisons with published
+          water-mass classifications and regional Argo observations
+          introduce questions about its possible formation
+          and transformation history.
+        </p>
+
+        <p>
+          Simplified convective mixing experiments, atmospheric
+          heat budgets, and numerical particle tracking explore
+          potential transformation mechanisms and transport
+          pathways. Subsequent sensitivity experiments demonstrate
+          the difficulty of establishing a geographical origin,
+          even when numerical results appear consistent.
+        </p>
+
+        <p>
+          The investigation concludes with a discussion of
+          scientific uncertainty and a reflection on the
+          capabilities and limitations of generative AI
+          as a tool for exploratory scientific research.
         </p>
 
         <div class="tags">
-          <span class="tag">Water Masses</span>
+          <span class="tag">Heave–Spice</span>
           <span class="tag">Mode Water</span>
           <span class="tag">Potential Vorticity</span>
-          <span class="tag">TEOS-10</span>
+          <span class="tag">ERA5</span>
+          <span class="tag">Particle Tracking</span>
+          <span class="tag">Numerical Modeling</span>
         </div>
 
         <a class="project-link" href="hydrography.html">
@@ -277,15 +361,76 @@
 
     </section>
 
+    <section id="research-approach">
+
+      <div class="section-label">Learning and Methodology</div>
+
+      <h2>An AI-Assisted Exploration of Physical Oceanography</h2>
+
+      <p>
+        This project documents both an oceanographic investigation
+        and my development as an undergraduate student learning
+        to work with observational datasets, scientific literature,
+        and computational methods.
+      </p>
+
+      <p>
+        Generative AI was used throughout the investigation for
+        code development, conceptual explanations, methodological
+        suggestions, and interpretation. Its role evolved from
+        computational assistance to tutoring and, during the
+        more advanced stages, substantial guidance in designing
+        analytical and numerical experiments.
+      </p>
+
+      <p>
+        As the investigation progressed beyond the scope of my
+        current academic training, I became increasingly aware
+        of the distinction between being able to implement an
+        analytical method and possessing the scientific expertise
+        necessary to independently validate it.
+      </p>
+
+      <p>
+        The later numerical experiments have not been independently
+        reviewed by a specialist in physical oceanography.
+        Their results are presented as exploratory findings
+        rather than validated reconstructions of water-mass
+        formation or transport.
+      </p>
+
+      <p>
+        The investigation therefore documents not only the
+        scientific findings, but also the assumptions, unresolved
+        questions, and methodological limitations encountered
+        along the way.
+      </p>
+
+    </section>
+
     <section id="research-resources">
 
       <h2>Research Resources</h2>
 
       <p>
         The investigation uses publicly available oceanographic
-        datasets and open-source computational tools. Scientific
-        publications provide the physical and methodological
-        context for interpreting the observations.
+        and atmospheric datasets, including Argo hydrographic
+        observations, satellite altimetry, mesoscale eddy
+        trajectory records, and ERA5 atmospheric reanalysis.
+      </p>
+
+      <p>
+        Open-source computational tools support data processing,
+        thermodynamic calculations, geospatial analysis,
+        numerical experimentation, and visualization.
+        Scientific publications provide the physical and
+        methodological context for interpreting the observations.
+      </p>
+
+      <p>
+        The associated computational notebooks document the
+        analytical workflow, numerical experiments, and
+        intermediate results underlying the investigation.
       </p>
 
       <a class="project-link" href="references.html">
@@ -316,4 +461,3 @@
 
 </body>
 </html>
-
